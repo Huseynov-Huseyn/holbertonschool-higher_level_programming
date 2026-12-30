@@ -1,9 +1,4 @@
 #!/usr/bin/python3
-import string
 
-ascii_table = string.ascii_lowercase
-for i in reversed(range(len(ascii_table))):
-    letter = ascii_table[i]
-    if i % 2 == 0:
-        letter = letter.upper()
-    print("{}".format(letter), end="")
+for i in range(122, 96, -1):
+    print("{:c}".format(i if i % 2 == 0 else i - 32), end="")
