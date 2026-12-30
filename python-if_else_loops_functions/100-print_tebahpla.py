@@ -6,4 +6,4 @@ for i in reversed(range(len(ascii_table))):
     letter = ascii_table[i]
     if i % 2 == 0:
         letter = letter.upper()
-    print(letter, end="")
+    print("{}".format(letter), end="")
