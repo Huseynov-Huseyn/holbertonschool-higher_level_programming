@@ -12,4 +12,4 @@ def uppercase(str):
         else:
             output = output + chr(number)
 
-    print(output)
+    print("{}".format(output))
